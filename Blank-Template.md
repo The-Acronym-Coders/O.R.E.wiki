@@ -1,5 +1,4 @@
-Blank-Template:
-
+    Blank-Template:
     {
       "ore": [
         {
