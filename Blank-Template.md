@@ -1,5 +1,4 @@
-    Blank-Template:
-
+Blank-Template:
 Without Parameters:
 
     {
@@ -29,6 +28,7 @@ With Parameters:
         {
           "name": "",
           "type": "",
+          "params": {},
           "block": "",
           "blockCount": "",
           "size": "",
