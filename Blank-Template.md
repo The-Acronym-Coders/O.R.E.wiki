@@ -8,7 +8,7 @@ Without Parameters:
           "type": "",
           "replaceable": [],
           "block": "",
-
+          "blockCount": "",
           "minHeight": "",
           "maxHeight": "",
           "chunkChance": "",
@@ -16,9 +16,6 @@ Without Parameters:
           "biomes": [""],
           "dimensionsRestriction": "",
           "dimensions": []
-
-          "blockCount": "",
-          "size": "",
         }
       ]
     }
@@ -32,7 +29,7 @@ With Parameters:
           "type": "",
           "replaceable": [],
           "block": "",
-
+          "blockCount": "",
           "params": {},
           "minHeight": "",
           "maxHeight": "",
@@ -41,9 +38,6 @@ With Parameters:
           "biomes": [""],
           "dimensionsRestriction": "",
           "dimensions": []
-
-          "blockCount": "",
-          "size": "",
         }
       ]
     }
