@@ -1,6 +1,7 @@
     Blank-Template:
 
 Without Parameters:
+
     {
       "ore": [
         {
@@ -22,6 +23,7 @@ Without Parameters:
     }
 
 With Parameters:
+
     {
       "ore": [
         {
