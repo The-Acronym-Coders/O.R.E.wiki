@@ -6,17 +6,19 @@ Without Parameters:
         {
           "name": "",
           "type": "",
+          "replaceable": [],
           "block": "",
-          "blockCount": "",
-          "size": "",
+
           "minHeight": "",
           "maxHeight": "",
-          "replaceable": [],
           "chunkChance": "",
           "biomeRestriction": "",
           "biomes": [""],
           "dimensionsRestriction": "",
           "dimensions": []
+
+          "blockCount": "",
+          "size": "",
         }
       ]
     }
@@ -28,18 +30,20 @@ With Parameters:
         {
           "name": "",
           "type": "",
-          "params": {},
+          "replaceable": [],
           "block": "",
-          "blockCount": "",
-          "size": "",
+
+          "params": {},
           "minHeight": "",
           "maxHeight": "",
-          "replaceable": [],
           "chunkChance": "",
           "biomeRestriction": "",
           "biomes": [""],
           "dimensionsRestriction": "",
           "dimensions": []
+
+          "blockCount": "",
+          "size": "",
         }
       ]
     }
