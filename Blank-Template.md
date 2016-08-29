@@ -1,5 +1,5 @@
 Blank-Template:
-Without Parameters:
+Without Params Section:
 
     {
       "ore": [
@@ -20,7 +20,7 @@ Without Parameters:
       ]
     }
 
-With Parameters:
+With Params Section:
 
     {
       "ore": [
