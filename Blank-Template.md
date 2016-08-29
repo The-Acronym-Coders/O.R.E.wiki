@@ -1,4 +1,3 @@
-Blank-Template:
 Without Params Section:
 
     {
