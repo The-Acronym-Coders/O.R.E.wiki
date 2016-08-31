@@ -9,6 +9,9 @@ Same as "cluster" but spawns in a more spread of out fashion compared to vanilla
 Accepts no additional Params outside of the basic; "block", "blockCount", "replace", etc.
 
 **large-vein:**  
-
+The "large-vein" generator will allow you to create well large-veins of ore.    
+"veinHeight":  
+"veinWidth":  
+"---":  
 
 **geode:**  
