@@ -11,9 +11,9 @@ Accepts no additional Params outside of the basic; "block", "blockCount", "repla
 **large-vein:**  
 The "large-vein" generator will allow you to create well large-veins of ore.    
 
-Params:  
-"veinHeight":  
-"veinWidth":  
-"---":  
+***Params:***  
+*"veinHeight":*  
+*"veinWidth":*  
+*"---":*  
 
 **geode:**  
