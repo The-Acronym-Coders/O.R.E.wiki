@@ -6,7 +6,7 @@ Most of the generators will accept a set of parameters (see the Blank Template &
 Vanilla-style Ore Clusters
 
 ***Params:***  
-**Optional**
+**Optional**  
 *"noise":* - Accepts a Numerical Value 
   
 -----------------------------------------------------
@@ -29,12 +29,12 @@ The "geode" Generator generates a either solid or hollow Sphere with an outer cr
 (Think Railcraft Abyssal Stone Geodes)
 
 ***Params:***  
-**Required**
+**Required**  
 *"crust":* - Accepts a Block Id (IE. minecraft:stone, railcraft:stone:5)
 *"geodeWidth":* - Accepts a Numerical Value
 *"geodeHeight":* - Accepts a Numerical Value
 
-**Optional**
+**Optional** 
 *"crustLayers":* - Accepts a Numerical Value
 *"hollow":* - Accepts a true/false boolean  
 -----------------------------------------------------
