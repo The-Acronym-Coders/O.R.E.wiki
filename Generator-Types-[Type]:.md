@@ -4,16 +4,31 @@ Most of the generators will accept a set of parameters (see the Blank Template &
 **cluster:**  
 Vanilla-style Ore Clusters, Accepts no additional Params outside of the basic; "block", "blockCount", "replace", etc.
 
-**sparse-cluster:**  
-Same as "cluster" but spawns in a more spread of out fashion compared to vanilla ores.   
-Accepts no additional Params outside of the basic; "block", "blockCount", "replace", etc.
+***Params:***
+**Optional**
+*"noise":* - Accepts a Numerical Value 
 
 **large-vein:**  
 The "large-vein" generator will allow you to create well large-veins of ore.    
 
-***Params:***  
-*"veinHeight":*  
-*"veinWidth":*  
-*"---":*  
+***Params:***
+**Required**  
+*"veinHeight":* - Accepts a Numerical Value  
+*"veinWidth":* - Accepts a Numerical Value
 
-**geode:**  
+**Optional**  
+*"noise":* - Accepts a Numerical Value   
+
+**geode:**
+The Geode Generator generates a either solid or hollow Sphere with an outer crust and an inner filling.
+(Think Railcraft Abyssal Stone Geodes)
+
+***Params:***
+**Required**
+*"crust":* - Accepts a Block Id (IE. minecraft:stone, railcraft:stone:5)
+*"geodeWidth":* - Accepts a Numerical Value
+*"geodeHeight":* - Accepts a Numerical Value
+
+**Optional**
+*"crustLayers":* - Accepts a Numerical Value
+*"hollow":* - Accepts a true/false boolean
