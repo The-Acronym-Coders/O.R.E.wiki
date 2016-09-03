@@ -1,6 +1,7 @@
 **Currently we will feature 3 planned basic generator types:**   
 Most of the generators will accept a set of parameters (see the Blank Template & Example Pages).
-
+  
+-----------------------------------------------------
 **Cluster:** - *"cluster"*  
 Vanilla-style Ore Clusters
 
@@ -35,4 +36,5 @@ The "geode" Generator generates a either solid or hollow Sphere with an outer cr
 
 **Optional**
 *"crustLayers":* - Accepts a Numerical Value
-*"hollow":* - Accepts a true/false boolean
+*"hollow":* - Accepts a true/false boolean  
+-----------------------------------------------------
