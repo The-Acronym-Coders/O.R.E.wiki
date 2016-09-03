@@ -4,7 +4,7 @@ Most of the generators will accept a set of parameters (see the Blank Template &
 **Cluster:** - *"cluster"*
 Vanilla-style Ore Clusters, Accepts no additional Params outside of the basic; "block", "blockCount", "replace", etc.
 
-***Params:***
+***Params:***  
 **Optional**
 *"noise":* - Accepts a Numerical Value 
 
