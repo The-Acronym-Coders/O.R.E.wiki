@@ -1,7 +1,7 @@
 **Currently we will feature 3 planned basic generator types:**   
 Most of the generators will accept a set of parameters (see the Blank Template & Example Pages).
 
-**Cluster:** - *"cluster"*
+**Cluster:** - *"cluster"*  
 Vanilla-style Ore Clusters, Accepts no additional Params outside of the basic; "block", "blockCount", "replace", etc.
 
 ***Params:***  
@@ -23,7 +23,7 @@ The "large-vein" generator will allow you to create well large-veins of ore.
   
 -----------------------------------------------------
   
-**Geode:** - *"geode"*
+**Geode:** - *"geode"*  
 The "geode" Generator generates a either solid or hollow Sphere with an outer crust and an inner filling.
 (Think Railcraft Abyssal Stone Geodes)
 
