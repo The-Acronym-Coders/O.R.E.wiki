@@ -13,7 +13,7 @@ Vanilla-style Ore Clusters, Accepts no additional Params outside of the basic; "
 **Large-Vein:** - *"large-vein"*  
 The "large-vein" generator will allow you to create well large-veins of ore.    
 
-***Params:***
+***Params:***  
 **Required**  
 *"veinHeight":* - Accepts a Numerical Value  
 *"veinWidth":* - Accepts a Numerical Value
@@ -27,7 +27,7 @@ The "large-vein" generator will allow you to create well large-veins of ore.
 The "geode" Generator generates a either solid or hollow Sphere with an outer crust and an inner filling.
 (Think Railcraft Abyssal Stone Geodes)
 
-***Params:***
+***Params:***  
 **Required**
 *"crust":* - Accepts a Block Id (IE. minecraft:stone, railcraft:stone:5)
 *"geodeWidth":* - Accepts a Numerical Value
