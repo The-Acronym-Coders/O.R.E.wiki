@@ -31,10 +31,10 @@ The "geode" Generator generates a either solid or hollow Sphere with an outer cr
 ***Params:***  
 **Required**  
 *"crust":* - Accepts a Block Id (IE. minecraft:stone, railcraft:stone:5)
-*"geodeWidth":* - Accepts a Numerical Value
+*"geodeWidth":* - Accepts a Numerical Value  
 *"geodeHeight":* - Accepts a Numerical Value
 
 **Optional**  
-*"crustLayers":* - Accepts a Numerical Value
+*"crustLayers":* - Accepts a Numerical Value  
 *"hollow":* - Accepts a true/false boolean  
 -----------------------------------------------------
