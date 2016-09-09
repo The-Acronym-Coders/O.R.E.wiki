@@ -37,4 +37,5 @@ The "geode" Generator generates a either solid or hollow Sphere with an outer cr
 **Optional**  
 *"crustLayers":* - Accepts a Numerical Value  
 *"hollow":* - Accepts a true/false boolean  
+
 -----------------------------------------------------
