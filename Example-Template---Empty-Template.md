@@ -1,4 +1,4 @@
-`{  
+{  
 	"ore": [  
 	  {  
 		"name": "Test",  
@@ -25,7 +25,7 @@
 		"dimensions": []  
 	}  
   ]  
-}`  
+}  
 
 
 Example Config:  
