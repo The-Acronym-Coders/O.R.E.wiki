@@ -20,5 +20,5 @@ https://gist.github.com/Lanse505/77a7026029adb6eb358010259ea237f8
 			"dimensionsRestriction": "none",
 			"dimensions": []
 		}
-	   ]
+	  ]
 	}
