@@ -24,7 +24,7 @@
 			"dimensionsRestriction": "none",
 			"dimensions": []
 		}
-	]
+	   ]
 	}
 
 
