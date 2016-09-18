@@ -15,13 +15,8 @@ Vanilla-style Ore Clusters
 The "large-vein" generator will allow you to create well large-veins of ore.    
 
 ***Params:***  
-**Required**  
-*"veinHeight":* - Accepts a Numerical Value  
-*"veinWidth":* - Accepts a Numerical Value
+*"sparse":*  
 
-**Optional**  
-*"noise":* - Accepts a Numerical Value   
-  
 -----------------------------------------------------
   
 **Geode:** - *"geode"*  
