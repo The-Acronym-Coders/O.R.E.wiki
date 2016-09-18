@@ -29,14 +29,9 @@ The "geode" Generator generates a either solid or hollow Sphere with an outer cr
 (Think Railcraft Abyssal Stone Geodes)
 
 ***Params:***  
-**Required**  
 *"width":*    - Accepts a Number Int  
 *"height":*    - Accepts a Number Int  
 *"hollow":*    - Accepts a True/False Boolean  
 *"outline":*    - Accepts a Unlocalized Name  
-
-**Optional**  
-*"crustLayers":* - Accepts a Numerical Value  
-*"hollow":* - Accepts a true/false boolean  
 
 -----------------------------------------------------
