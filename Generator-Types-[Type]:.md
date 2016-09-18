@@ -30,4 +30,9 @@ The "geode" Generator generates a either solid or hollow Sphere with an outer cr
 *"hollow":*    - Accepts a True/False Boolean  
 *"outline":*    - Accepts a Unlocalized Name  
 
+-----------------------------------------------------  
+
+**Experimental:** - *"???"*  
+**"More Info Soon"**  
+
 -----------------------------------------------------
