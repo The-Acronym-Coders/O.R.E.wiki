@@ -1,4 +1,4 @@
-**Currently we will feature 3 planned basic generator types:**   
+**Currently we will feature 3 Main basic generator types and 1 Experimental:**   
 Most of the generators will accept a set of parameters (see the Blank Template & Example Pages).
   
 -----------------------------------------------------
