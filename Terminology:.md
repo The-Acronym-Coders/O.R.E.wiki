@@ -11,6 +11,6 @@
 "chunkChance": ,						- This field accepts a number value and it decides the chance to spawn in a chunk [1 in X]
 "biomeRestriction": "none",	            - This field accepts 1 of 3 booleans: "none", "whitelist", "blacklist". ["none" simply disregards biome restrictions]
 "biomes": [],							- This field accepts a Regex-Supported Array of Unlocalized Biome Names. 
-"dimensionsRestriction": "none",		                - This field accepts 1 of 3 booleans: "none", "whitelist", "blacklist". ["none" simply disregards dimension restrictions]
+"dimensionsRestriction": "none",	    - This field accepts 1 of 3 booleans: "none", "whitelist", "blacklist". ["none" simply disregards dimension restrictions]
 "dimensions": []						- This field accepts a Array of Dimension Ids 
 ```
