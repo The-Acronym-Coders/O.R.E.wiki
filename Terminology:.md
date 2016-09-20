@@ -3,7 +3,7 @@
 -"type": "",							- This field accepts a generator name string (Current Valid Options: cluster, vein, geode, "ore") [Disclaimer: "ore" is currently unfinished and in-development]
 -"blocks": {},						  	- This field accepts an array of unlocalized block names to decide what blocks to spawn("minecraft:stone", "enderio:---", "Chisel:basalt", Etc)
 -"genTries": ,						  	- This field accepts a number value to decide how many times to place this generation in a valid chunk - Accepts a Number Value [SHOULD NOT BE HIGHER THAN 30], 
--"blockCount": ,							- This field accepts a number value to decide how many blocks that the generation will contain - [For Geode this decides how many blocks it spawns inside the shell]
+-"blockCount": ,						- This field accepts a number value to decide how many blocks that the generation will contain - [For Geode this decides how many blocks it spawns inside the shell]
 -"minHeight": ,							- This field accepts a number value to decide the minY level to allow spawning
 -"maxHeight": ,							- This field accepts a number value to decide the maxY level to allow spawning
 -"params": {},							- This field is filled in with additional Parameters for certain generations. [This must be here regardless of not using additional parameters]
