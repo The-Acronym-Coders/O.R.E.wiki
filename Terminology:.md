@@ -1,4 +1,4 @@
-
+```
 "name": "",						        - This field accepts a unique Identifier Name ("Cookie", "Test1", "IronOreVein")
 "type": "",							    - This field accepts a generator name string (Current Valid Options: cluster, vein, geode, "ore") [Disclaimer: "ore" is currently unfinished and in-development]
 "blocks": {},						  	- This field accepts an array of unlocalized block names to decide what blocks to spawn("minecraft:stone", "enderio:---", "Chisel:basalt", Etc)
@@ -13,3 +13,4 @@
 "biomes": [],							- This field accepts a Regex-Supported Array of Unlocalized Biome Names. 
 "dimensionsRestriction": "none",	    - This field accepts 1 of 3 booleans: "none", "whitelist", "blacklist". ["none" simply disregards dimension restrictions]
 "dimensions": []						- This field accepts a Array of Dimension Ids 
+```
